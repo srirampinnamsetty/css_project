@@ -1,0 +1,718 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+.container{
+    height: 100vh;
+    position: relative;
+    background: url('https://sherohomefood.in/wp-content/uploads/2021/05/SHF_home-slide-1.jpg');
+    background-size: cover;     
+  background-repeat: no-repeat;
+  display: flex;
+ flex-direction: column;
+  justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      overflow: hidden;
+ 
+}
+.overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.45);
+}
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    z-index: 2;
+}
+ nav .logo {
+       font-family: 'Pacifico', 'Times New Roman', Times, serif; 
+    font-size: 40px;
+    color: white;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    }
+      nav ul {
+        font-family: 'Times New Roman', Times, serif;
+      display: flex;
+      list-style: none;
+      gap: 30px;
+      font-size:20px;
+      text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    }
+ nav ul li a {
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+ nav ul li i{
+        font-size: 20px;
+    }
+    nav ul li i:hover{
+        color: black;
+        transform: scale(3);
+    }
+      nav ul li a:hover {
+      color: #030300;
+    }
+    .hero-content subtitle{
+      font-style: italic;
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 60px;
+  font-weight: lighter ;
+    }
+.hero-content {
+      position: relative;
+      z-index: 2;
+    }
+.hero-content h4 {
+    font-style: italic;
+     font-size: 28px;
+      color: #ffeb3b;
+      margin-bottom: 10px;
+}
+ .hero-content h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 80px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    section{
+        padding: 100px 10%;
+        text-align: center;
+    }
+    section h2{
+        font-size: 30px;
+        margin-bottom: 20px;
+        font-family: 'Playfair Display', serif;
+    }
+    section p {
+      max-width: 700px;
+      margin: auto;
+      color: #666;
+    }
+    
+    /* ------ */
+     .menu-items {
+      display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: nowrap;
+    }
+    .menu-card img{
+   border-radius: 30px;
+    }
+    .welcome{
+   display: flex;
+    align-items: center;
+  justify-content: center;
+  gap: 50px;
+  height: 100vh; 
+  padding: 0 8%;
+  background-color: #fff;
+    }
+ .welcome2{
+   display: flex;
+    align-items: center;
+  justify-content: center;
+  gap: 50px;
+  height: 100vh; 
+  padding: 0 8%;
+  background-color: #fff;
+    }
+    .food {
+  flex: 1 1 45%;
+  width: 100%;
+  height: 80vh;
+}
+  .food2 {
+  flex: 1 1 45%;
+  width: 100%;
+  height: 80vh;
+}
+.food img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+.food2 img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+.text {
+  flex: 1 1 45%;
+  color: #333;
+  text-align: left;
+  height: 80vh;
+}
+.text2 {
+  flex: 1 1 45%;
+  color: #333;
+  text-align: left;
+  height: 80vh;
+}
+
+.text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.3;
+  position: relative;
+  top: 50px;
+  text-shadow: #030300;
+}
+.text2 h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.3;
+  position: relative;
+  top: 50px;
+  text-shadow: #030300;
+}
+.text p{
+  font-family: 'Playfair Display', serif;
+  position: relative;
+  top: 100px;
+  text-shadow: #030300;
+}
+.text2 p{
+  font-family: 'Playfair Display', serif;
+  position: relative;
+  top: 100px;
+  text-shadow: #030300;
+}
+.text h4{
+  position: relative;
+  top: 150px;
+}
+.text2 h4{
+  position: relative;
+  top: 150px;
+}
+.team{
+  display: flex;
+   justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+}
+.team-member{
+   background: #110101;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.team-member img{
+   width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.team-member h4 {
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 5px;
+}
+.team-member h5 {
+  font-size: 14px;
+  color: #888;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+ 
+.team-member p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+@media (max-width: 992px) {
+  .team {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.cuisine{
+  width: 100%;
+  height: 120vh;
+  background-image: url('https://srikrishnasweets.com/cdn/shop/files/11_8a98ea10-5524-4dc2-8eeb-ae412736e1ba_2048x.png?v=1729540662');
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.incuisine{
+  background: white;
+  height: 80vh;
+  width: 100%;
+  box-shadow: #030300;
+  text-align: center;
+  padding: 30px;
+  
+}
+.incuisine img{
+   width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+  
+}
+.incuisine h2{
+   font-family: 'Playfair Display', serif;
+  color: #333;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+.incuisine .subtitle {
+   font-style: italic;
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 60px;
+}
+.stater-main{
+  display: flex;
+  justify-content: space-between;
+   gap: 80px;
+  flex-wrap: wrap;
+  text-align: left;
+
+}
+.starters h3, .mains h3 {
+  color: orangered;
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+.menu-item {
+  border-bottom: 1px dotted #ddd;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+}
+
+.item-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-info h4 {
+  font-size: 16px;
+  color: #333;
+}
+
+.price {
+  font-size: 15px;
+  color: #666;
+}
+
+.menu-item p {
+  font-size: 14px;
+  color: #888;
+  font-style: italic;
+  margin-top: 8px;
+}
+@media (max-width: 900px) {
+  .stater-main {
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+.menu-btn {
+  margin-top: 40px;
+  padding: 12px 30px;
+  border: 1.5px solid #333;
+  background: transparent;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.menu-btn:hover {
+  background: #333;
+  color: white;
+}
+footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 30px 10%;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        gap: 15px;
+      }
+      .hero-content h1 {
+        font-size: 45px;
+      }
+      section {
+        padding: 70px 5%;
+      }
+    }
+    /* .fill{
+      height: 100vh;
+      text-align: center;
+      gap: 20px;
+    } */
+
+    /* ===== CONTACT SECTION ===== */
+.contact-section {
+  background: #fff;
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.contact-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.contact-container h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  line-height: 1.5;
+  color: #d90f0f;
+  font-style: italic;
+}
+
+.hours {
+  margin-bottom: 50px;
+}
+
+.day {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 500px;
+  margin: 0 auto;
+  font-size: 16px;
+  color: #333;
+  padding: 10px 0;
+}
+
+.day strong {
+  font-weight: 600;
+}
+
+.day span {
+  font-family: 'Poppins', sans-serif;
+  color: #555;
+}
+
+.hours hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.address {
+  text-align: center;
+  margin-top: 40px;
+  line-height: 1.8;
+}
+
+.address p {
+  margin: 15px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+.address strong {
+  font-weight: 600;
+  color: #111;
+}
+
+@media (max-width: 600px) {
+  .day {
+    flex-direction: column;
+    gap: 5px;
+  }
+  .hours hr {
+    max-width: 80%;
+  }
+}
+.booknow{
+  background-image: url('https://res.cloudinary.com/hz3gmuqw6/image/upload/c_fill,h_450,q_auto,w_710/f_auto/wip--21-healthiest-fruits-to-eat-in-2024-php3RGRfc');
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 120vh;
+  padding: 90px;
+}
+.whitebook{
+  background-color: white;
+  height: 90vh;
+  border-radius: 10px;
+  text-align: center;
+  padding: 30px;
+}
+  .whitebook h2{
+font-size: 40px;
+font-family: 'Times New Roman', Times, serif;
+  }
+.whitebook .subtitle {
+   font-style: italic;
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 60px;
+}
+.booking-form {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap:50px;
+}
+.form-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.form-row input,
+.form-row select {
+  flex: 1;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border: none;
+  border-bottom: 2px solid #eee;
+}
+.form-row input:focus,
+.form-row select:focus {
+  border-color: #f39c12;
+}
+.btn {
+  width:200px ;
+  background:gray;
+  color: rgb(6, 0, 0);
+  border: none;
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #22b5e6;
+}
+@media (max-width: 992px) {
+
+  nav {
+    padding: 20px 5%;
+  }
+
+  nav ul {
+    gap: 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 55px;
+  }
+
+  .menu-items {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .welcome, 
+  .welcome2 {
+    height: auto;
+    padding: 60px 5%;
+    flex-wrap: wrap;
+  }
+
+  .food, 
+  .food2 {
+    height: auto;
+  }
+
+  .text, 
+  .text2 {
+    height: auto;
+    text-align: center;
+  }
+
+  .text h2, 
+  .text2 h2 {
+    top: 0;
+  }
+
+  .text p,
+  .text2 p,
+  .text h4,
+  .text2 h4 {
+    top: 0;
+  }
+
+  .team {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .cuisine {
+    height: auto;
+    padding: 5%;
+    background-position: center;
+  }
+
+  .stater-main {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+
+  .booknow {
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .whitebook {
+    height: auto;
+    padding: 20px;
+  }
+}
+.hero-content h4,h1 {
+  animation: premiumFade 1.5s ease-in-out forwards alternate;
+}
+
+@keyframes premiumFade {
+  0% {
+    opacity: 0;
+    letter-spacing: 2px;
+    transform: translateY(-10px);
+  }
+  100% {
+    opacity: 1;
+    letter-spacing: 6px;
+    transform: translateY(0);
+  }
+}
+/* ---- */
+.menu-card {
+  opacity: 0;
+  transform: translateY(40px) scale(0.9);
+  animation: menuZoom 1s ease-out forwards;
+}
+
+.menu-card:nth-child(1) {
+  animation-delay: 0.3s;
+}
+
+.menu-card:nth-child(2) {
+  animation-delay: 0.6s;
+}
+
+.menu-card:nth-child(3) {
+  animation-delay: 0.9s;
+}
+
+@keyframes menuZoom {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+/*  */
+.welcome .food,
+.welcome2 .food2,
+.welcome .text,
+.welcome2 .text2 {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: welcomeFade 1s ease-out forwards;
+}
+
+.welcome .food {
+  transform: translateX(-80px);
+  animation-delay: 0.3s;
+}
+
+.welcome .text {
+  transform: translateX(80px);
+  animation-delay: 0.6s;
+}
+
+.welcome2 .text2 {
+  transform: translateX(-80px);
+  animation-delay: 0.3s;
+}
+
+.welcome2 .food2 {
+  transform: translateX(80px);
+  animation-delay: 0.6s;
+}
+
+@keyframes welcomeFade {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/*  */
+.team-member {
+  opacity: 0;
+  transform: translateY(40px) scale(0.95);
+  animation: teamFade 1s ease-out forwards;
+}
+
+.team-member:nth-child(1) {
+  animation-delay: 0.3s;
+}
+
+.team-member:nth-child(2) {
+  animation-delay: 0.6s;
+}
+
+.team-member:nth-child(3) {
+  animation-delay: 0.9s;
+}
+
+.team-member:nth-child(4) {
+  animation-delay: 1.2s;
+}
+
+@keyframes teamFade {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
